@@ -52,7 +52,7 @@ namespace Tanks.Interface
 		[SerializeField, Tooltip("Задержка между перетеканиями очков из индикатора в сумму"), Space, Range(.1f, 100f)]
 		private float _overflowPointsPerSecond = .2f;
 		[SerializeField, Tooltip("Максимальный размер шрифта поля суммы"), Range(5f, 100f)]
-		private float _maxSumFontSize = 45f;
+		private float _maxSumFontSize = 5f;
 		[SerializeField, Tooltip("Настройки заполнения индикатора")]
 		private CarnageSettings _settings;
 
